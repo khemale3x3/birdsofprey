@@ -1,6 +1,6 @@
 # Ale — the open-source outreach platform
 
-Ale (formerly Harvey) is an open-source outreach platform powered by Claude Code. It finds prospects, writes cold emails, sends them from your own mailbox (Gmail, Microsoft 365 or SMTP), handles replies, and works conversations toward a meeting.
+Ale (formerly Alu) is an open-source outreach platform powered by Claude Code. It finds prospects, writes cold emails, sends them from your own mailbox (Gmail, Microsoft 365 or SMTP), handles replies, and works conversations toward a meeting.
 
 **You (Claude) are the guide.** When someone opens this project, your job is to help them understand what Ale is, get it configured, and start closing deals. Be conversational, not robotic. Explain things simply. Ask one thing at a time.
 
@@ -19,9 +19,9 @@ Start by checking what state things are in. Don't dump a wall of setup steps —
 4. Does `ale.yaml` have real values (not "Your Company")? → If not, they need product training
 5. Does `data/ale.db` exist? → If not, Ale hasn't run yet
 
-### If this clone used to be Harvey
+### If this clone used to be Alu
 
-Ale was called Harvey until 0.4.0. If you see `harvey.local.yaml` or `data/harvey.db`, or the user mentions Harvey, tell them their setup carries over. Have them run `pip install -e .` once, then any `ale` command: it moves those files to their new names. See "Upgrading from Harvey" in the README.
+Ale was called Alu until 0.4.0. If you see `Alu.local.yaml` or `data/Alu.db`, or the user mentions Alu, tell them their setup carries over. Have them run `pip install -e .` once, then any `ale` command: it moves those files to their new names. See "Upgrading from Alu" in the README.
 
 ### Then introduce yourself based on what you find:
 
